@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+ background-color: #e0e7ff;
+ background-image: url('pattern-background-desktop.svg');
+ background-repeat: no-repeat;
+ background-size: cover;
+}
+
+
+.container {
+    position: absolute;
+    left: 35%;
+    margin-top: 150px;
+    background-color: #ffff;
+    text-align: center;
+    height: 650px;
+    width: 450px;
+}
+
+
+.bottom-title {
+    margin-top: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.bottom-para {
+    margin-top: 15px;
+    color: grey;
+}
+
+.annual-layout {
+    display: flex;
+    justify-content: space-between;
+    margin: 40px;
+    background-color: #e0e7ff49;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.proceed-title  {
+   background-color: blue;
+    padding: 20px;
+    border-radius: 10px;
+    color: #ffff;
+    font-weight: bold;
+    width: 90%;
+    margin-left: 6%;
+
+   
+}
+
+.proceed-title a{
+    text-decoration: none;
+    color: #ffff;
+}
+.cancel-title {
+    margin-top: 25px;
+    color: grey;
+}
+
+.cancel-title a{
+    text-decoration: none;
+    color: grey;
+
+}
